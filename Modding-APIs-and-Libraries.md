@@ -1,5 +1,3 @@
-# Modding APIs and Libraries
-
 Since most modders are now moving to Thunderstore and players are using mod managers that can manage dependencies, we do not need to worry as much about making users install multiple different libraries just to play your one mod. If you haven't put your mod there yet, then [do so](https://docs.smods.dev/Guides/Thunderstore/).
 
 Until now, I have seen most developers ignore these libraries in favor of reinventing the wheel or (worse imo) trying to push every single feature into the one shared library (SMODS).
@@ -10,7 +8,7 @@ Well, hopefully that ends soon. I am presenting you here with a (non-comprehensi
 
 The main mod loader for Balatro. If you want to make a mod you need to depend on it. If you try to tell me about other ways to load mods in the replies I will come for you.
 
-If your mod adds any kind of new gameplay content, I would recommend also depending on SMODS (see below), but if your mod only has quality of life or technical features you may prefer to depend only on Lovely to let users play your mod with a mostly vanilla environment. 
+If your mod adds any kind of new gameplay content, I would recommend also depending on SMODS (see below), but if your mod only has quality of life or technical features you may prefer to depend only on Lovely to let users play your mod with a mostly vanilla environment.
 
 Either way, Lovely provides a way for mods to inject or replace code from the base game. This is less preferable to using one of the APIs below (that's why they exist) but unavoidable when making even a mod with intermediate complexity.
 
@@ -21,7 +19,7 @@ See also: [What is a patch?](https://github.com/nh6574/VanillaRemade/wiki#whats-
 
 ## SMODS
 
-SMODS (also called Steamodded) is the premier API for content. As in it's the only good updated one (disclaimer: I am part of the SMODS team). 
+SMODS (also called Steamodded) is the premier API for content. As in it's the only good updated one (disclaimer: I am part of the SMODS team).
 
 There's no space for me to describe the amount of features SMODS adds so I won't. Read the documentation. I also wrote plenty of that so it's the same.
 
@@ -58,18 +56,19 @@ See also: [How to make a texture pack](https://github.com/nh6574/VanillaRemade/w
 A library that consolidates a bunch of different features and utilities from different mods by various SpectralPack devs.
 
 Features include:
-   - Gamesets
-   - Card credits
-   - Value manipulation
-   - Forcetriggering
-   - Automatic pluralization in localization 
-   - ^mult and ^chips without Amulet
-   - Deck redeeming
-   - Usable Jokers
-   - Level chips and mult modifications
-   - Vouchers and Boosters anywhere
-   - Ascension Power (from Entropy)
-   - and more...
+
+- Gamesets
+- Card credits
+- Value manipulation
+- Forcetriggering
+- Automatic pluralization in localization
+- ^mult and ^chips without Amulet
+- Deck redeeming
+- Usable Jokers
+- Level chips and mult modifications
+- Vouchers and Boosters anywhere
+- Ascension Power (from Entropy)
+- and more...
 
 Basically if you ever wanted to copy Cryptid now you don't need to copy the code. (Please don't copy the old Cryptid code)
 
@@ -85,7 +84,7 @@ Provides a basic library to add extra buttons to Jokers (to make them usable, fo
 
 ## Spectrum API
 
-API that handles Spectrum hands (hands with more than 4 suits). 
+API that handles Spectrum hands (hands with more than 4 suits).
 
 [Repository](https://github.com/lord-ruby/SpectrumAPI)
 [Documentation](https://github.com/lord-ruby/SpectrumAPI/wiki)
@@ -103,7 +102,7 @@ Allows adding custom currencies.
 [Repository](https://github.com/ThunderEdge73/Wallet)
 [Documentation](https://github.com/ThunderEdge73/Wallet#how-to-use-this-api)
 
-## TheEncounter 
+## TheEncounter
 
 API for random events (similar to other roguelikes like Slay the Spire).
 
@@ -201,7 +200,7 @@ Consumable stacking mod.
 
 [Repository](https://github.com/lord-ruby/Overflow)
 
-### JokerDisplay 
+### JokerDisplay
 
 Show information under Jokers (this one is bad because I made it).
 
