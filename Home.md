@@ -620,6 +620,7 @@ if context.type == "eval" then
         condition = localize('ph_defeat_the_boss'), -- Text in the eval row
         pos = tag.pos, -- Sprite atlas position
         tag = tag -- Tag object
+    }
 end
 if context.type == "immediate" then
     -- Immediately after skipping a Blind or when reaching the Blind select state
